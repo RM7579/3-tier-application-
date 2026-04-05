@@ -1,0 +1,20 @@
+Overview:
+Hosted on:
+  Amazon S3 (static website hosting)
+  Amazon CloudFront (for fast delivery)
+--------------------------------------------
+
+Project Structure
+3-tier-aws/
+├── main.tf
+├── variables.tf
+├── outputs.tf
+├── vpc.tf
+├── ec2.tf
+├── alb.tf
+├── rds.tf
+└── s3.tf
+Provider (main.tf)
+provider "aws" {
+  region = "ap-south-1"
+}
